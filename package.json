@@ -1,0 +1,18 @@
+{
+  "name": "mailog-local",
+  "productName": "MaiLog Local",
+  "version": "1.0.0",
+  "description": "Local, offline-first maimai DX score tracker. Unofficial fan-made tool, not affiliated with SEGA.",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "demo": "electron . --mock",
+    "serve": "node src/standalone.js",
+    "serve:demo": "node src/standalone.js --mock",
+    "test": "node test/calc.test.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}
